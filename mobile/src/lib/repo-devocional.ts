@@ -1500,6 +1500,470 @@ export const DEVOTIONAL_2026_05_30_EN: RepoDevocional = {
   tags: ['Broken Relationships'],
 };
 
+// ─── 2026-05-12: Comunidad / Community ───────────────────────────────────────
+
+export const DEVOCIONAL_2026_05_12: RepoDevocional = {
+  id: 'mateo1820RVR1960',
+  date: '2026-05-12',
+  language: 'es',
+  version: 'RVR1960',
+  versiculo:
+    'Mateo 18:20 RVR1960: "Porque donde dos o tres se reúnen en mi nombre, allí estoy yo en medio de ellos."',
+  reflexion:
+    'En medio de los momentos caóticos de la vida, a menudo nos sentimos solos, incluso en una multitud. El peso de las cargas personales puede aislarnos al punto de que pedir ayuda se convierte en una tarea titánica. Sin embargo, la Escritura nos recuerda la verdad profunda de que Dios está presente cuando nos reunimos en Su nombre. Ya sea en pequeños grupos o grandes congregaciones, el misterio de Su presencia nos une. El dolor de sentirse invisible y no apreciado puede disolverse en el calor de la comunidad. Esta conexión divina refleja el corazón de Cristo, quien nunca quiso que camináramos solos. A través de la comunión, Él brinda un espacio donde comienza la sanación, se restaura la esperanza y el amor se multiplica.',
+  para_meditar: [
+    {
+      cita: 'Hebreos 10:24-25',
+      texto: 'Y considerémonos unos a otros para estimularnos al amor y a las buenas obras; no dejando de congregarnos, como algunos tienen por costumbre, sino exhortándonos; y tanto más, cuanto veis que aquel día se acerca.',
+    },
+    {
+      cita: 'Romanos 12:15',
+      texto: 'Gozaos con los que se gozan; llorad con los que lloran.',
+    },
+    {
+      cita: 'Eclesiastés 4:9-10',
+      texto: 'Mejor son dos que uno; porque tienen mejor paga de su trabajo. Porque si cayeren, el uno levantará a su compañero; pero ¡ay del solo! que cuando cayere, no habrá segundo que lo levante.',
+    },
+  ],
+  oracion:
+    'Querido Dios, en los momentos de soledad, recuérdame el don de la comunidad que has puesto a mi alrededor. Ayúdame a superar mi miedo al rechazo y abre mi corazón al amor y apoyo de quienes caminan junto a mí en este viaje. Muéstrame la belleza de dar y recibir, y déjame ver a los demás como Tú los ves. Sana mis heridas a través de las conexiones que formo, y que Tu presencia se sienta en nuestras reuniones. Gracias por la bendición de la comunidad, donde puedo encontrar un destello de Tu reino aquí en la Tierra.',
+  tags: ['Comunidad'],
+};
+
+export const DEVOTIONAL_2026_05_12_EN: RepoDevocional = {
+  id: 'matthew1820KJV',
+  date: '2026-05-12',
+  language: 'en',
+  version: 'KJV',
+  versiculo:
+    'Matthew 18:20 KJV: "For where two or three are gathered together in my name, there am I in the midst of them."',
+  reflexion:
+    "In the midst of life's chaotic moments, we often find ourselves feeling alone, even in a crowd. The weight of personal burdens can isolate us to a point where reaching out becomes a Herculean task. Yet, Scripture reminds us of the profound truth that God is present when we gather in His name. Whether in small groups or large congregations, the mystery of His presence binds us together. The pain of feeling invisible and unappreciated can dissolve in the warmth of community. This divine connection reflects the heart of Christ, who never intended for us to walk alone. Through fellowship, He provides a space where healing begins, hope is restored, and love multiplies.",
+  para_meditar: [
+    {
+      cita: 'Hebrews 10:24-25',
+      texto: 'And let us consider one another to provoke unto love and to good works: not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching.',
+    },
+    {
+      cita: 'Romans 12:15',
+      texto: 'Rejoice with them that do rejoice, and weep with them that weep.',
+    },
+    {
+      cita: 'Ecclesiastes 4:9-10',
+      texto: 'Two are better than one; because they have a good reward for their labour. For if they fall, the one will lift up his fellow: but woe to him that is alone when he falleth; for he hath not another to help him up.',
+    },
+  ],
+  oracion:
+    "Dear God, in moments of loneliness, remind me of the gift of community You've placed around me. Help me overcome my fear of rejection and open my heart to the love and support of those who walk this journey beside me. Show me the beauty of giving and receiving, and let me see others as You see them. Heal my wounds through the connections I form, and may Your presence be felt in our gatherings. Thank You for the blessing of community, where I can find a glimpse of Your kingdom here on Earth.",
+  tags: ['Community'],
+};
+
+// ─── 2026-05-17: Familia / Family ─────────────────────────────────────────────
+
+export const DEVOCIONAL_2026_05_17: RepoDevocional = {
+  id: 'galatas62RVR1960',
+  date: '2026-05-17',
+  language: 'es',
+  version: 'RVR1960',
+  versiculo:
+    'Gálatas 6:2 RVR1960: "Llevad los unos las cargas de los otros, y cumplid así la ley de Cristo."',
+  reflexion:
+    '¿Has sentido alguna vez que las tensiones familiares te aprisionan, cortando tu corazón con palabras susurradas que dejan cicatrices? El mundo nos enseña a priorizar el yo, pero en la familia de Dios, recordamos que nunca estamos solos en la tormenta. Cada lágrima derramada tiene lágrimas compañeras; cada grito de angustia, un eco. En el dolor de los fracasos familiares, encontramos a un Salvador que aspira a unir los pedazos destrozados con su amor tierno.\n\nCristo cargó con nuestras cargas en el Calvario, un acto de gracia desinteresada que nos une eternamente a Él y entre nosotros. En nuestras luchas, Él nos invita a compartir las cargas de otros, abrazando la verdad de que nuestras cargas pueden ser pesadas, pero nunca están destinadas a llevarse solas.',
+  para_meditar: [
+    {
+      cita: 'Efesios 4:32',
+      texto: 'Antes sed benignos unos con otros, misericordiosos, perdonándoos unos a otros, como Dios también os perdonó a vosotros en Cristo.',
+    },
+    {
+      cita: 'Génesis 50:20',
+      texto: 'Vosotros pensasteis mal contra mí, mas Dios lo encaminó a bien, para hacer lo que vemos hoy, para mantener en vida a mucho pueblo.',
+    },
+    {
+      cita: 'Proverbios 17:17',
+      texto: 'En todo tiempo ama el amigo, y es como un hermano en tiempo de angustia.',
+    },
+  ],
+  oracion:
+    'Querido Dios, mi corazón está cansado de las tensiones y fracturas dentro de mi familia. Anhelo sanidad y unidad, pero a menudo me siento impotente para reparar las piezas rotas. En mi debilidad, acércanos. Abre nuestros corazones al perdón, y deja que la gracia fluya donde el dolor ha permanecido. Renueva nuestros lazos con Tu amor, pues nos acompañas en este camino. Únenos bajo Tu guía, y que la paz habite en nuestros corazones. Gracias por la promesa de que nada está fuera de Tu alcance. Amén.',
+  tags: ['Familia'],
+};
+
+export const DEVOTIONAL_2026_05_17_EN: RepoDevocional = {
+  id: 'galatians62KJV',
+  date: '2026-05-17',
+  language: 'en',
+  version: 'KJV',
+  versiculo:
+    'Galatians 6:2 KJV: "Bear ye one another\'s burdens, and so fulfil the law of Christ."',
+  reflexion:
+    "Have you ever felt like family tensions are closing in, cutting your heart with whispered words that leave scars? The world teaches us to prioritize self, yet in God's family, we're reminded that we are never alone in the storm. Each tear shed has companion tears; each cry of anguish, an echo. In the heartbreak of family failures, we encounter a Savior who aspires to mend the shattered pieces with His tender love.\n\nChrist bore our burdens on Calvary, an act of selfless grace binding us eternally to Him and one another. In our struggles, He invites us to share each other's loads, leaning into the truth that our burdens may be heavy, but they are never meant to be carried alone.",
+  para_meditar: [
+    {
+      cita: 'Ephesians 4:32',
+      texto: "And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ's sake hath forgiven you.",
+    },
+    {
+      cita: 'Genesis 50:20',
+      texto: 'But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.',
+    },
+    {
+      cita: 'Proverbs 17:17',
+      texto: 'A friend loveth at all times, and a brother is born for adversity.',
+    },
+  ],
+  oracion:
+    "Dear God, my heart is weary with the strains and fractures within my family. I long for healing and unity, but often feel powerless to mend the broken pieces. In my weakness, draw near to us. Open our hearts to forgiveness, and let grace flow where hurt has lingered. Renew our bonds with Your love, for You walk with us on this journey. Unite us under Your guidance, and may peace dwell in our hearts. Thank You for the promise that nothing is beyond Your touch. Amen.",
+  tags: ['Family'],
+};
+
+// ─── 2026-05-18: Culpa y Gracia / Guilt and Grace ────────────────────────────
+
+export const DEVOCIONAL_2026_05_18: RepoDevocional = {
+  id: 'juan19RVR1960',
+  date: '2026-05-18',
+  language: 'es',
+  version: 'RVR1960',
+  versiculo:
+    '1 Juan 1:9 RVR1960: "Si confesamos nuestros pecados, él es fiel y justo para perdonarnos los pecados y limpiarnos de toda maldad."',
+  reflexion:
+    'La culpa puede aferrar nuestro corazón, encadenándonos a errores del pasado y susurrándonos que no somos dignos de amor, especialmente del amor de Dios. A menudo pensamos que nuestros fallos son demasiados y demasiado profundos para ser perdonados. Los cargamos como piedras pesadas, sin poder soltarlos, creyendo que nos definen. Sin embargo, en esos momentos de desesperación, la gracia se alza como una mano amable extendida. Nos invita a venir tal como somos, cargados y rotos, y promete llevar nuestro peso. La gracia no ignora los errores; los transforma en algo hermoso. Al soltar y confiar en el amor interminable de Dios, encontramos que la gracia no solo cubre la culpa; sana, redime y renueva.',
+  para_meditar: [
+    {
+      cita: 'Salmo 51:10',
+      texto: 'Crea en mí, oh Dios, un corazón limpio, y renueva un espíritu recto dentro de mí.',
+    },
+    {
+      cita: 'Romanos 8:1',
+      texto: 'Ahora, pues, ninguna condenación hay para los que están en Cristo Jesús.',
+    },
+    {
+      cita: 'Isaías 43:25',
+      texto: 'Yo, yo soy el que borro tus rebeliones por amor de mí mismo, y no me acordaré de tus pecados.',
+    },
+  ],
+  oracion:
+    'Padre, vengo a Ti cargada con el peso de mis errores pasados. Mi corazón está pesado y cansado. En este momento, confieso mis pecados, sabiendo que no puedo esconderlos de Ti. Sin embargo, en medio de mi culpa, confío en Tu gracia. Por favor, deja que Tu perdón lave mi alma cansada, trayendo paz y renovación. Padre, crea en mí un corazón limpio y renueva un espíritu firme en mí. Gracias por no darme la espalda jamás, por estar siempre ahí, incluso cuando me alejo de Ti. Ayúdame a caminar en la luz de Tu gracia hoy. Amén.',
+  tags: ['Culpa y gracia'],
+};
+
+export const DEVOTIONAL_2026_05_18_EN: RepoDevocional = {
+  id: '1john19KJV',
+  date: '2026-05-18',
+  language: 'en',
+  version: 'KJV',
+  versiculo:
+    '1 John 1:9 KJV: "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness."',
+  reflexion:
+    "Guilt has a way of gripping our heart, chaining us to past mistakes and whispering that we're unworthy of love, especially God's. Often, we think that our failures are too many and too deep to be forgiven. We carry them like heavy stones, unable to let go, believing they define who we are. Yet, in those moments of despair, grace stands like a gentle hand extended. It invites us to come as we are, burdened and broken, and promises to carry our weight. Grace is not about overlooking mistakes; it's about transforming them into something beautiful. As we let go and trust in God's unending love, we find that grace doesn't just cover guilt; it heals, redeems, and renews.",
+  para_meditar: [
+    {
+      cita: 'Psalm 51:10',
+      texto: 'Create in me a clean heart, O God; and renew a right spirit within me.',
+    },
+    {
+      cita: 'Romans 8:1',
+      texto: 'There is therefore now no condemnation to them which are in Christ Jesus.',
+    },
+    {
+      cita: 'Isaiah 43:25',
+      texto: 'I, even I, am he that blotteth out thy transgressions for mine own sake, and will not remember thy sins.',
+    },
+  ],
+  oracion:
+    "Father, I come to You burdened with the weight of my past mistakes. My heart is heavy and tired. In this moment, I confess my sins, knowing I can't hide them from You. Yet, in the midst of my guilt, I trust in Your grace. Please, let Your forgiveness wash over my weary soul, bringing peace and renewal. Father, create within me a clean heart and renew a steadfast spirit in me. Thank You for never turning away, for always being there, even when I turn from You. Help me to walk in the light of Your grace today. Amen.",
+  tags: ['Guilt and Grace'],
+};
+
+// ─── 2026-05-19: Temor / Fear ─────────────────────────────────────────────────
+
+export const DEVOCIONAL_2026_05_19: RepoDevocional = {
+  id: 'timoteo17RVR1960',
+  date: '2026-05-19',
+  language: 'es',
+  version: 'RVR1960',
+  versiculo:
+    '2 Timoteo 1:7 RVR1960: "Porque no nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio."',
+  reflexion:
+    'El temor tiene una forma de atraparnos, susurrando mentiras que paralizan nuestro corazón. Nos dice que no somos suficientes, que fracasaremos, que estamos solos. En esos momentos, cuando el miedo parece abrumador, es fácil olvidar que estamos en manos de un Dios infinitamente más fuerte que nuestros mayores temores. El antídoto para esto no es nuestro propio valor, sino la promesa de que Dios está con nosotros, en poder y amor, anclándonos en un pensamiento claro. Abrazar Su presencia transforma el miedo en momentos de fe, moviéndonos de la parálisis a la acción. Recordamos que el temor no nos define — el amor de Dios sí.',
+  para_meditar: [
+    {
+      cita: 'Josué 1:9',
+      texto: 'Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.',
+    },
+    {
+      cita: 'Salmo 27:1',
+      texto: 'Jehová es mi luz y mi salvación; ¿a quién temeré? Jehová es la fortaleza de mi vida; ¿de quién me he de atemorizar?',
+    },
+    {
+      cita: 'Isaías 41:10',
+      texto: 'No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios que te esfuerzo; siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia.',
+    },
+  ],
+  oracion:
+    'Querido Dios, el miedo a menudo nubla mi visión y aprieta mi corazón. En esos momentos, recuérdame que Tu presencia es más grande que mis temores. Guíame a confiar en Tu fuerza y amor. Levanta el peso de mi ansiedad y reemplázalo con Tu paz que me sostiene. Enséñame a dar pasos de fe, a apoyarme en Tus promesas y a encontrar descanso en la certeza de que nunca estoy solo. Gracias por ser mi refugio y fortaleza. Amén.',
+  tags: ['Temor'],
+};
+
+export const DEVOTIONAL_2026_05_19_EN: RepoDevocional = {
+  id: '2timothy17KJV',
+  date: '2026-05-19',
+  language: 'en',
+  version: 'KJV',
+  versiculo:
+    '2 Timothy 1:7 KJV: "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind."',
+  reflexion:
+    "Fear has a way of gripping us, whispering lies that paralyze our hearts. It tells us we are not enough, that we will fail, that we are alone. In these moments, when fear seems overwhelming, it is easy to forget that we are held by a God who is infinitely stronger than our greatest fears. The antidote to this is not our own courage but the promise that God is with us, in power and love, grounding us in sound thinking. Embracing His presence transforms fear into moments of faith, moving us from paralysis to action. We are reminded that fear does not define us — God's love does.",
+  para_meditar: [
+    {
+      cita: 'Joshua 1:9',
+      texto: 'Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.',
+    },
+    {
+      cita: 'Psalm 27:1',
+      texto: 'The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?',
+    },
+    {
+      cita: 'Isaiah 41:10',
+      texto: 'Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.',
+    },
+  ],
+  oracion:
+    "Dear God, fear often clouds my vision and grips my heart. In these moments, remind me that Your presence is greater than my fears. Guide me to trust in Your strength and love. Lift the heavy weight of anxiety and replace it with Your peace that sustains me. Teach me to step with faith, to lean on Your promises, and to find rest in the assurance that I am never alone. Thank You for being my refuge and strength. Amen.",
+  tags: ['Fear'],
+};
+
+// ─── 2026-05-21: Trabajo y Vocación / Work and Calling ───────────────────────
+
+export const DEVOCIONAL_2026_05_21: RepoDevocional = {
+  id: 'jeremias2911RVR1960',
+  date: '2026-05-21',
+  language: 'es',
+  version: 'RVR1960',
+  versiculo:
+    'Jeremías 29:11 RVR1960: "Porque yo sé los planes que tengo para vosotros, dice Jehová, planes de bienestar y no de mal, para daros porvenir y una esperanza."',
+  reflexion:
+    'El trabajo muchas veces se siente como un ciclo interminable, cada día se desvanece en el siguiente con poco sentido de propósito. Es fácil perder de vista nuestra vocación cuando estamos abrumados por plazos y expectativas. Sin embargo, en estos momentos de incertidumbre, Jeremías 29:11 nos recuerda gentilmente que no estamos olvidados. Dios ve el cansancio grabado en nuestros corazones y nos promete un futuro lleno de esperanza. Cuando rendimos nuestro agotamiento a Él, lo que una vez se sintió como ansiedad puede transformarse en una oración de confianza. Nuestro trabajo diario, entonces, se convierte no solo en una tarea; es una ofrenda, un acto de adoración donde encontramos el propósito de Dios para nuestras vidas.',
+  para_meditar: [
+    {
+      cita: 'Colosenses 3:23',
+      texto: 'Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres.',
+    },
+    {
+      cita: 'Proverbios 16:3',
+      texto: 'Encomienda a Jehová tus obras, y tus pensamientos serán afirmados.',
+    },
+    {
+      cita: 'Romanos 8:28',
+      texto: 'Y sabemos que a los que aman a Dios, todas las cosas les ayudan a bien, esto es, a los que conforme a su propósito son llamados.',
+    },
+  ],
+  oracion:
+    'Señor, en medio de mi ajetreo y ansiedad, recuérdame Tu presencia. Ayúdame a ver la obra de mis manos como un reflejo de Tu propósito en mi vida. Cuando me sienta abrumado, permíteme descansar en Tu promesa de un futuro lleno de esperanza. Transforma mi ansiedad en oración y mis tareas diarias en actos de adoración. Que cada esfuerzo glorifique a Ti, y que encuentre paz sabiendo que tienes un plan para mí. Dame la fuerza para confiar en Tus caminos, incluso cuando el camino parezca incierto. Amén.',
+  tags: ['Trabajo y vocación'],
+};
+
+export const DEVOTIONAL_2026_05_21_EN: RepoDevocional = {
+  id: 'jeremiah2911KJV',
+  date: '2026-05-21',
+  language: 'en',
+  version: 'KJV',
+  versiculo:
+    'Jeremiah 29:11 KJV: "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end."',
+  reflexion:
+    "Work often feels like a relentless cycle, each day blurring into the next with little sense of purpose. It's easy to lose sight of our calling when we are overwhelmed by deadlines and expectations. Yet, in these moments of uncertainty, Jeremiah 29:11 gently reminds us that we are not forgotten. God sees the exhaustion etched into our hearts and promises us a future filled with hope. When we surrender our weariness to Him, what once felt like anxiety can transform into a prayer of trust. Our daily work, then, becomes not just a task, but an offering, an act of worship where we meet God's purpose for our lives.",
+  para_meditar: [
+    {
+      cita: 'Colossians 3:23',
+      texto: 'And whatsoever ye do, do it heartily, as to the Lord, and not unto men.',
+    },
+    {
+      cita: 'Proverbs 16:3',
+      texto: 'Commit thy works unto the LORD, and thy thoughts shall be established.',
+    },
+    {
+      cita: 'Romans 8:28',
+      texto: 'And we know that all things work together for good to them that love God, to them who are the called according to his purpose.',
+    },
+  ],
+  oracion:
+    "Lord, in the midst of my busyness and anxiety, remind me of Your presence. Help me see the work of my hands as a reflection of Your purpose in my life. When I feel overwhelmed, let me rest in Your promise for a hopeful future. Transform my anxiety into prayer, and my daily tasks into acts of worship. May every effort bring glory to You, and may I find peace in knowing that You have a plan for me. Give me the strength to trust in Your ways, even when the path seems uncertain. Amen.",
+  tags: ['Work and Calling'],
+};
+
+// ─── 2026-05-24: Fidelidad en la Rutina / Everyday Faithfulness ──────────────
+
+export const DEVOCIONAL_2026_05_24: RepoDevocional = {
+  id: 'galatas69RVR1960',
+  date: '2026-05-24',
+  language: 'es',
+  version: 'RVR1960',
+  versiculo:
+    'Gálatas 6:9 RVR1960: "No nos cansemos de hacer el bien, porque a su debido tiempo cosecharemos si no nos damos por vencidos."',
+  reflexion:
+    'La fidelidad diaria a menudo es eclipsada por lo mundano. Anhelamos momentos de grandeza, creyendo que son el signo máximo de una vida fiel. Sin embargo, es en la consistencia silenciosa — hacer el bien sin aplausos, servir sin reconocimiento — donde nuestra fe echa raíces profundas y crece más fuerte. Esta verdad puede resultar desalentadora cuando nuestros días están llenos de tareas aparentemente triviales. Sin embargo, Dios ve cada acto de fidelidad. Cuando nos cansamos de la rutina, cuando nuestros corazones cuestionan el valor de nuestros esfuerzos, su promesa permanece: cosecharemos a su debido tiempo si no nos rendimos. Confía en lo silencioso, porque es ahí donde Dios cultiva una resistencia y fortaleza que de otro modo no descubriríamos.',
+  para_meditar: [
+    {
+      cita: 'Mateo 25:21',
+      texto: 'Su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré; entra en el gozo de tu señor.',
+    },
+    {
+      cita: 'Lamentaciones 3:22-23',
+      texto: 'Por la misericordia de Jehová no hemos sido consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad.',
+    },
+    {
+      cita: 'Filipenses 4:13',
+      texto: 'Todo lo puedo en Cristo que me fortalece.',
+    },
+  ],
+  oracion:
+    'Señor, en medio de mis días ordinarios, a veces me siento invisible. Recuérdame que mis pequeños esfuerzos, aunque no sean vistos, son preciosos para Ti. Anhelo ver Tu mano en mi rutina, sentir Tu presencia en lo mundano. Dame la fuerza para permanecer fiel cuando nadie más ve y el valor para seguir plantando semillas de amor. Ayúdame a confiar en Tus promesas, que mi servicio silencioso florezca en algo hermoso a Tu tiempo. Llena mi corazón de paz, sabiendo que estás cerca. Amén.',
+  tags: ['Fidelidad en la rutina'],
+};
+
+export const DEVOTIONAL_2026_05_24_EN: RepoDevocional = {
+  id: 'galatians69KJV',
+  date: '2026-05-24',
+  language: 'en',
+  version: 'KJV',
+  versiculo:
+    'Galatians 6:9 KJV: "And let us not be weary in well doing: for in due season we shall reap, if we faint not."',
+  reflexion:
+    "Everyday faithfulness is often overshadowed by the mundane. We crave moments of grandeur, believing them to be the ultimate signs of a faithful life. Yet, it's in the quiet consistency — doing good without applause, serving without recognition — that our faith roots deeply and grows strongest. This truth can feel deflating when our days are filled with seemingly trivial tasks. However, God sees every act of faithfulness. When we tire of the routine, when our hearts question the value of our efforts, His promise stands: a harvest will come if we do not give up. Trust in the quiet, for it is there that God cultivates a resilience and strength we might not otherwise discover.",
+  para_meditar: [
+    {
+      cita: 'Matthew 25:21',
+      texto: 'His lord said unto him, Well done, thou good and faithful servant: thou hast been faithful over a few things, I will make thee ruler over many things: enter thou into the joy of thy lord.',
+    },
+    {
+      cita: 'Lamentations 3:22-23',
+      texto: "It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.",
+    },
+    {
+      cita: 'Philippians 4:13',
+      texto: 'I can do all things through Christ which strengtheneth me.',
+    },
+  ],
+  oracion:
+    "Lord, in the midst of my ordinary days, I sometimes feel invisible. Remind me that my small, unnoticed efforts are precious to You. I long to see Your hand in my routine, to feel Your presence in the mundane. Give me the strength to remain faithful when no one else sees and the courage to continue planting seeds of love. Help me trust in Your promises, that my quiet service blossoms into something beautiful in Your time. Fill my heart with peace, knowing that You are near. Amen.",
+  tags: ['Everyday Faithfulness'],
+};
+
+// ─── 2026-05-29: Soltar el Control / Letting Go ──────────────────────────────
+
+export const DEVOCIONAL_2026_05_29: RepoDevocional = {
+  id: 'pedro57RVR1960',
+  date: '2026-05-29',
+  language: 'es',
+  version: 'RVR1960',
+  versiculo:
+    '1 Pedro 5:7 RVR1960: "Echad toda vuestra ansiedad sobre él, porque él tiene cuidado de vosotros."',
+  reflexion:
+    'La vida a menudo parece una serie de batallas, cada una exigiendo nuestro control constante. Nos aferramos a planes, relaciones y sueños con manos desesperadas, temiendo el caos que podría seguir si soltamos. Sin embargo, Dios nos llama a soltar, prometiendo una paz que sobrepasa todo entendimiento. Él comprende el peso de nuestras cargas y nos invita a echar nuestras ansiedades sobre Él. ¿Y si nuestra lucha no está en soltar, sino en confiar en las manos a las que las entregamos? No estamos solos en nuestros miedos. Cada momento de rendición nos acerca a Su corazón, donde la paz real, no esa frágil que construimos, se despliega suavemente.',
+  para_meditar: [
+    {
+      cita: 'Filipenses 4:6-7',
+      texto: 'Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias. Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús.',
+    },
+    {
+      cita: 'Proverbios 3:5-6',
+      texto: 'Fíate de Jehová de todo tu corazón, y no te apoyes en tu propia prudencia. Reconócelo en todos tus caminos, y él enderezará tus veredas.',
+    },
+    {
+      cita: 'Mateo 11:28',
+      texto: 'Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar.',
+    },
+  ],
+  oracion:
+    'Amado Señor, vengo a Ti cansado de intentar controlar todo a mi alrededor. Me aferro a mis miedos y preocupaciones con tanta fuerza, temeroso de lo que podría pasar si los suelto. Pero escucho Tu suave susurro, recordándome que cuidas de mí profundamente. Ayúdame a soltar mis ansiedades y colocarlas en Tus manos, confiando en que estás obrando todo para mi bien. En momentos de duda, sé mi consuelo y mi paz. Enséñame a caminar en fe, sabiendo que Tú sostienes mi hoy y mi mañana. Amén.',
+  tags: ['Soltar el control'],
+};
+
+export const DEVOTIONAL_2026_05_29_EN: RepoDevocional = {
+  id: '1peter57KJV',
+  date: '2026-05-29',
+  language: 'en',
+  version: 'KJV',
+  versiculo:
+    '1 Peter 5:7 KJV: "Casting all your care upon him; for he careth for you."',
+  reflexion:
+    "Life often feels like a series of battles, each demanding our relentless control. We cling to plans, relationships, and dreams with desperate hands, fearing the chaos that might follow if we release our grip. God, however, calls us to let go, promising a peace that surpasses understanding. He understands the weight of our burdens and invites us to cast our cares upon Him. What if our struggle isn't in the letting go, but in trusting the hands we release them to? We are not alone in our fears. Each moment of surrender is a step closer to His heart, where real peace, not the fragile kind we construct, gently unfolds.",
+  para_meditar: [
+    {
+      cita: 'Philippians 4:6-7',
+      texto: "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.",
+    },
+    {
+      cita: 'Proverbs 3:5-6',
+      texto: 'Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths.',
+    },
+    {
+      cita: 'Matthew 11:28',
+      texto: 'Come unto me, all ye that labour and are heavy laden, and I will give you rest.',
+    },
+  ],
+  oracion:
+    "Dear Lord, I come to You weary from trying to control everything around me. I hold onto my fears and worries so tightly, afraid of what might happen if I let them go. But I hear Your gentle whisper, reminding me that You care for me deeply. Help me to release my anxieties and place them in Your hands, trusting that You are working all things for my good. In moments of doubt, be my comfort and my peace. Teach me to walk in faith, knowing that You hold my today and my tomorrow. Amen.",
+  tags: ['Letting Go'],
+};
+
+// ─── 2026-05-31: Ansiedad / Anxiety ──────────────────────────────────────────
+
+export const DEVOCIONAL_2026_05_31: RepoDevocional = {
+  id: 'pedro57bRVR1960',
+  date: '2026-05-31',
+  language: 'es',
+  version: 'RVR1960',
+  versiculo:
+    '1 Pedro 5:7 RVR1960: "Echad toda vuestra ansiedad sobre él, porque él tiene cuidado de vosotros."',
+  reflexion:
+    'La vida a menudo se siente como una tormenta, un torbellino implacable de responsabilidades, expectativas y miedos que nunca parece calmarse. La ansiedad no es extraña en estos momentos; se aferra fuertemente, susurrando mentiras de insuficiencia y aislamiento. Sin embargo, en medio de este caos, Dios ofrece una invitación profunda. Nos llama a echar estas cargas sobre Él, un recordatorio de que no estamos solos y de que Él se preocupa profundamente por nosotros.\n\nImagina el peso que se levanta cuando elegimos confiar en Su amor inquebrantable. Nuestras preocupaciones quizás no desaparezcan de inmediato, pero en el abrazo de Dios, ya no nos definen. Su amor se convierte en una fortaleza, un lugar de refugio donde la paz no solo es posible, sino que está prometida.',
+  para_meditar: [
+    {
+      cita: 'Salmo 55:22',
+      texto: 'Echa sobre Jehová tu carga, y él te sustentará; no dejará para siempre caído al justo.',
+    },
+    {
+      cita: 'Isaías 26:3',
+      texto: 'Tú guardarás en completa paz a aquel cuyo pensamiento en ti persevera; porque en ti ha confiado.',
+    },
+    {
+      cita: 'Juan 14:27',
+      texto: 'La paz os dejo, mi paz os doy; yo no os la doy como el mundo la da. No se turbe vuestro corazón, ni tenga miedo.',
+    },
+  ],
+  oracion:
+    'Querido Padre, vengo a Ti con el corazón cargado y la mente llena de temor. En estos momentos de ansiedad, recuérdame Tu amoroso cuidado. Quiero confiar en Tu promesa de llevar mis cargas. Ayúdame a soltar el control y descansar en Tu presencia. Estoy agradecido porque caminas conmigo en cada tormenta. Que Tu paz, que sobrepasa todo entendimiento, guarde mi corazón y mi mente hoy. Amén.',
+  tags: ['Ansiedad'],
+};
+
+export const DEVOTIONAL_2026_05_31_EN: RepoDevocional = {
+  id: '1peter57bKJV',
+  date: '2026-05-31',
+  language: 'en',
+  version: 'KJV',
+  versiculo:
+    '1 Peter 5:7 KJV: "Casting all your care upon him; for he careth for you."',
+  reflexion:
+    "Life often feels like a storm, a relentless whirlwind of responsibilities, expectations, and fears that never seems to settle. Anxiety is not a stranger in these moments; it clings tightly, whispering lies of inadequacy and isolation. Yet, amid this turmoil, God offers a profound invitation. He calls us to cast these burdens upon Him, a reminder that we are not alone and that He deeply cares for us.\n\nImagine the weight lifted when we choose to trust in His unwavering love. Our worries may not vanish instantly, but in God's embrace, they no longer define us. His love becomes a stronghold, a place of refuge where peace is not just possible but promised.",
+  para_meditar: [
+    {
+      cita: 'Psalm 55:22',
+      texto: 'Cast thy burden upon the LORD, and he shall sustain thee: he shall never suffer the righteous to be moved.',
+    },
+    {
+      cita: 'Isaiah 26:3',
+      texto: 'Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.',
+    },
+    {
+      cita: 'John 14:27',
+      texto: 'Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.',
+    },
+  ],
+  oracion:
+    "Dear Father, I come to You with my heart heavy and my mind racing with fear. In these moments of anxiety, remind me of Your loving care. I want to trust in Your promise to carry my burdens. Help me release the grip of control and rest in Your presence. I am grateful You walk with me through every storm. Let Your peace, which surpasses all understanding, guard my heart and mind today. Amen.",
+  tags: ['Anxiety'],
+};
+
 // ─── 2026-06-01: Confianza / Trust ───────────────────────────────────────────
 export const DEVOCIONAL_2026_06_01: RepoDevocional = {
   id: 'proverbios35RVR1960',
@@ -2102,18 +2566,26 @@ export const REPO_DEVOCIONALS: Record<string, { es: RepoDevocional; en: RepoDevo
   '2026-05-08': { es: DEVOCIONAL_2026_05_08,  en: DEVOTIONAL_2026_05_08_EN,  imageUrl: REPO_IMAGES[9]  }, // Mountain sunrise
   '2026-05-10': { es: DEVOCIONAL_2026_05_10,  en: DEVOTIONAL_2026_05_10_EN,  imageUrl: REPO_IMAGES[10] }, // Forest path
   '2026-05-11': { es: DEVOCIONAL_2026_05_11,  en: DEVOTIONAL_2026_05_11_EN,  imageUrl: REPO_IMAGES[11] }, // Valley view
+  '2026-05-12': { es: DEVOCIONAL_2026_05_12,  en: DEVOTIONAL_2026_05_12_EN,  imageUrl: REPO_IMAGES[0]  }, // Community
   '2026-05-13': { es: DEVOCIONAL_2026_05_13,  en: DEVOTIONAL_2026_05_13_EN,  imageUrl: REPO_IMAGES[0]  }, // Sunrise over mountains
   '2026-05-14': { es: DEVOCIONAL_2026_05_14,  en: DEVOTIONAL_2026_05_14_EN,  imageUrl: REPO_IMAGES[1]  }, // Golden field
   '2026-05-15': { es: DEVOCIONAL_2026_05_15,  en: DEVOTIONAL_2026_05_15_EN,  imageUrl: REPO_IMAGES[2]  }, // Misty forest
   '2026-05-16': { es: DEVOCIONAL_2026_05_16,  en: DEVOTIONAL_2026_05_16_EN,  imageUrl: REPO_IMAGES[3]  }, // Sunlight through trees
+  '2026-05-17': { es: DEVOCIONAL_2026_05_17,  en: DEVOTIONAL_2026_05_17_EN,  imageUrl: REPO_IMAGES[4]  }, // Family
+  '2026-05-18': { es: DEVOCIONAL_2026_05_18,  en: DEVOTIONAL_2026_05_18_EN,  imageUrl: REPO_IMAGES[5]  }, // Guilt and Grace
+  '2026-05-19': { es: DEVOCIONAL_2026_05_19,  en: DEVOTIONAL_2026_05_19_EN,  imageUrl: REPO_IMAGES[6]  }, // Fear
   '2026-05-20': { es: DEVOCIONAL_2026_05_20,  en: DEVOTIONAL_2026_05_20_EN,  imageUrl: REPO_IMAGES[4]  }, // Ocean waves
+  '2026-05-21': { es: DEVOCIONAL_2026_05_21,  en: DEVOTIONAL_2026_05_21_EN,  imageUrl: REPO_IMAGES[7]  }, // Work and Calling
   '2026-05-22': { es: DEVOCIONAL_2026_05_22,  en: DEVOTIONAL_2026_05_22_EN,  imageUrl: REPO_IMAGES[5]  }, // Flowers
   '2026-05-23': { es: DEVOCIONAL_2026_05_23,  en: DEVOTIONAL_2026_05_23_EN,  imageUrl: REPO_IMAGES[6]  }, // Mountain valley
+  '2026-05-24': { es: DEVOCIONAL_2026_05_24,  en: DEVOTIONAL_2026_05_24_EN,  imageUrl: REPO_IMAGES[8]  }, // Everyday Faithfulness
   '2026-05-25': { es: DEVOCIONAL_2026_05_25,  en: DEVOTIONAL_2026_05_25_EN,  imageUrl: REPO_IMAGES[7]  }, // Lake reflection
   '2026-05-26': { es: DEVOCIONAL_2026_05_26,  en: DEVOTIONAL_2026_05_26_EN,  imageUrl: REPO_IMAGES[8]  }, // Waterfall
   '2026-05-27': { es: DEVOCIONAL_2026_05_27,  en: DEVOTIONAL_2026_05_27_EN,  imageUrl: REPO_IMAGES[9]  }, // Mountain sunrise
   '2026-05-28': { es: DEVOCIONAL_2026_05_28,  en: DEVOTIONAL_2026_05_28_EN,  imageUrl: REPO_IMAGES[10] }, // Forest path
+  '2026-05-29': { es: DEVOCIONAL_2026_05_29,  en: DEVOTIONAL_2026_05_29_EN,  imageUrl: REPO_IMAGES[9]  }, // Letting Go
   '2026-05-30': { es: DEVOCIONAL_2026_05_30,  en: DEVOTIONAL_2026_05_30_EN,  imageUrl: REPO_IMAGES[11] }, // Valley view
+  '2026-05-31': { es: DEVOCIONAL_2026_05_31,  en: DEVOTIONAL_2026_05_31_EN,  imageUrl: REPO_IMAGES[10] }, // Anxiety
   '2026-06-01': { es: DEVOCIONAL_2026_06_01,  en: DEVOTIONAL_2026_06_01_EN,  imageUrl: REPO_IMAGES[0]  }, // Sunrise over mountains
   '2026-06-02': { es: DEVOCIONAL_2026_06_02,  en: DEVOTIONAL_2026_06_02_EN,  imageUrl: REPO_IMAGES[1]  }, // Golden field
   '2026-06-03': { es: DEVOCIONAL_2026_06_03,  en: DEVOTIONAL_2026_06_03_EN,  imageUrl: REPO_IMAGES[2]  }, // Misty forest
