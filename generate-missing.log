@@ -1,0 +1,306 @@
+[OK]  2026-06-09
+[OK]  2026-06-10
+[OK]  2026-06-11
+[OK]  2026-06-12
+[OK]  2026-06-13
+[OK]  2026-06-14
+[OK]  2026-06-15
+[OK]  2026-06-16
+[OK]  2026-06-17
+[OK]  2026-06-18
+--- PROGRESO: 10/102 procesados | OK=10 | FALLOS=0 ---
+[FAIL] 2026-06-19 — Failed to generate devotional
+[OK]  2026-06-20
+[OK]  2026-06-21
+[OK]  2026-06-22
+[OK]  2026-06-23
+[OK]  2026-06-24
+[FAIL] 2026-06-25 — Failed to generate devotional
+[OK]  2026-06-26
+[OK]  2026-06-27
+[OK]  2026-06-28
+--- PROGRESO: 20/102 procesados | OK=18 | FALLOS=2 ---
+[OK]  2026-06-29
+[FAIL] 2026-06-30 — Failed to generate devotional
+[OK]  2026-07-01
+[OK]  2026-07-02
+[OK]  2026-07-03
+[OK]  2026-07-04
+[OK]  2026-07-05
+[OK]  2026-07-06
+[FAIL] 2026-07-07 — <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Loading" />
+    <meta http-equiv="refresh" content="2" />
+    <title>Loading</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+                'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+                sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .App {
+            min-height: 100vh;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .text-container {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .dots {
+            display: flex;
+            gap: 8px;
+        }
+
+        .dots span {
+            width: 8px;
+            height: 8px;
+            background: #888;
+            border-radius: 50%;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .dots span:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+
+        .dots span:nth-child(3) {
+            animation-delay: 0.6s;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 0.3;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.8;
+                transform: scale(1.2);
+            }
+        }
+
+        #pixelCanvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: #151515;
+        }
+    </style>
+</head>
+<body>
+    <div class="App">
+        <canvas id="pixelCanvas"></canvas>
+        <div class="text-container">
+            <div class="dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // Pixel Wave Animation
+        const canvas = document.getElementById('pixelCanvas');
+        const ctx = canvas.getContext('2d');
+        
+        const resizeCanvas = () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        };
+        
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        const pixelSize = 10;
+        const animationSpeed = 0.01;
+        let time = 0;
+
+        const backgroundColor = '#151515';
+        const pixelColor = '#252525';
+        const opacityLevels = [1.0, 0.75, 0.5, 0.25];
+
+        const animate = () => {
+            ctx.fillStyle = backgroundColor;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            const cols = Math.ceil(canvas.width / pixelSize);
+            const rows = Math.ceil(canvas.height / pixelSize);
+
+            for (let x = 0; x < cols; x++) {
+                // Bottom gradient
+                const maxHeight = 15 + (x % 3);
+                const minHeight = 8 + (x % 3);
+                const heightRange = maxHeight - minHeight;
+                
+                const randomOffset1 = Math.sin(x * 4.7 + x * 0.23) * 1.5;
+                const randomOffset2 = Math.cos(x * 6.1 + x * 0.31) * 1.8;
+                const randomOffset3 = Math.sin(x * 8.3 + x * 0.17) * 1.2;
+                
+                const barHeight = Math.abs(
+                    Math.sin(x * 3.7 + time * (1.2 + x * 0.017) + randomOffset1) * 
+                    Math.sin(x * 2.3 + time * (0.6 + x * 0.013) + randomOffset2) *
+                    Math.cos(x * 1.9 + time * (0.8 + x * 0.021) + randomOffset3)
+                ) * heightRange + minHeight;
+                const pixelBarHeight = Math.floor(barHeight);
+
+                // Top gradient
+                const topMaxHeight = 12 + (x % 3);
+                const topMinHeight = 6 + (x % 3);
+                const topHeightRange = topMaxHeight - topMinHeight;
+                
+                const topRandomOffset1 = Math.cos(x * 5.1 + x * 0.27) * 1.3;
+                const topRandomOffset2 = Math.sin(x * 7.3 + x * 0.19) * 1.6;
+                const topRandomOffset3 = Math.cos(x * 9.7 + x * 0.23) * 1.1;
+                
+                const topBarHeight = Math.abs(
+                    Math.cos(x * 4.1 + time * (0.9 + x * 0.019) + topRandomOffset1) * 
+                    Math.cos(x * 2.7 + time * (1.1 + x * 0.015) + topRandomOffset2) *
+                    Math.sin(x * 1.3 + time * (0.7 + x * 0.018) + topRandomOffset3)
+                ) * topHeightRange + topMinHeight;
+                const topPixelBarHeight = Math.floor(topBarHeight);
+
+                // Draw bottom gradient
+                for (let pixelFromBottom = 0; pixelFromBottom < pixelBarHeight; pixelFromBottom++) {
+                    const y = rows - 1 - pixelFromBottom;
+                    if (y >= 0) {
+                        const opacityIndex = Math.min(Math.floor(pixelFromBottom / (pixelBarHeight / opacityLevels.length)), opacityLevels.length - 1);
+                        const opacity = opacityLevels[opacityIndex];
+                        
+                        ctx.fillStyle = `${pixelColor}${Math.floor(opacity * 255).toString(16).padStart(2, '0')}`;
+                        ctx.fillRect(x * pixelSize, y * pixelSize, pixelSize - 1, pixelSize - 1);
+                    }
+                }
+
+                // Draw top gradient
+                for (let pixelFromTop = 0; pixelFromTop < topPixelBarHeight; pixelFromTop++) {
+                    const y = pixelFromTop;
+                    if (y < rows) {
+                        const opacityIndex = Math.min(Math.floor(pixelFromTop / (topPixelBarHeight / opacityLevels.length)), opacityLevels.length - 1);
+                        const opacity = opacityLevels[opacityIndex];
+                        
+                        ctx.fillStyle = `${pixelColor}${Math.floor(opacity * 255).toString(16).padStart(2, '0')}`;
+                        ctx.fillRect(x * pixelSize, y * pixelSize, pixelSize - 1, pixelSize - 1);
+                    }
+                }
+            }
+
+            time += animationSpeed;
+            requestAnimationFrame(animate);
+        };
+
+        animate();
+    </script>
+</body>
+</html>
+[OK]  2026-07-08
+--- PROGRESO: 30/102 procesados | OK=26 | FALLOS=4 ---
+[OK]  2026-07-09
+[OK]  2026-07-10
+[OK]  2026-07-11
+[OK]  2026-07-12
+[FAIL] 2026-07-13 — Failed to generate devotional
+[FAIL] 2026-07-14 — Failed to generate devotional
+[FAIL] 2026-07-15 — Failed to generate devotional
+[FAIL] 2026-07-16 — Failed to generate devotional
+[FAIL] 2026-07-17 — Failed to generate devotional
+[FAIL] 2026-07-18 — Failed to generate devotional
+--- PROGRESO: 40/102 procesados | OK=30 | FALLOS=10 ---
+[FAIL] 2026-07-19 — Failed to generate devotional
+[FAIL] 2026-07-20 — Failed to generate devotional
+[FAIL] 2026-07-21 — Failed to generate devotional
+[FAIL] 2026-07-22 — Failed to generate devotional
+[FAIL] 2026-07-23 — Failed to generate devotional
+[FAIL] 2026-07-24 — Failed to generate devotional
+[FAIL] 2026-07-25 — Failed to generate devotional
+[FAIL] 2026-07-26 — Failed to generate devotional
+[FAIL] 2026-07-27 — Failed to generate devotional
+[FAIL] 2026-07-28 — Failed to generate devotional
+--- PROGRESO: 50/102 procesados | OK=30 | FALLOS=20 ---
+[FAIL] 2026-07-29 — Failed to generate devotional
+[FAIL] 2026-07-30 — Failed to generate devotional
+[FAIL] 2026-07-31 — Failed to generate devotional
+[FAIL] 2026-08-01 — Failed to generate devotional
+[FAIL] 2026-08-02 — Failed to generate devotional
+[FAIL] 2026-08-03 — Failed to generate devotional
+[FAIL] 2026-08-04 — Failed to generate devotional
+[FAIL] 2026-08-05 — Failed to generate devotional
+[FAIL] 2026-08-06 — Failed to generate devotional
+[FAIL] 2026-08-07 — Failed to generate devotional
+--- PROGRESO: 60/102 procesados | OK=30 | FALLOS=30 ---
+[FAIL] 2026-08-08 — Failed to generate devotional
+[FAIL] 2026-08-09 — Failed to generate devotional
+[FAIL] 2026-08-10 — Failed to generate devotional
+[FAIL] 2026-08-11 — Failed to generate devotional
+[FAIL] 2026-08-12 — Failed to generate devotional
+[FAIL] 2026-08-13 — Failed to generate devotional
+[FAIL] 2026-08-14 — Failed to generate devotional
+[FAIL] 2026-08-15 — Failed to generate devotional
+[FAIL] 2026-08-16 — Failed to generate devotional
+[FAIL] 2026-08-17 — Failed to generate devotional
+--- PROGRESO: 70/102 procesados | OK=30 | FALLOS=40 ---
+[FAIL] 2026-08-18 — Failed to generate devotional
+[FAIL] 2026-08-19 — Failed to generate devotional
+[FAIL] 2026-08-20 — Failed to generate devotional
+[FAIL] 2026-08-21 — Failed to generate devotional
+[FAIL] 2026-08-22 — Failed to generate devotional
+[FAIL] 2026-08-23 — Failed to generate devotional
+[FAIL] 2026-08-24 — Failed to generate devotional
+[FAIL] 2026-08-25 — Failed to generate devotional
+[FAIL] 2026-08-26 — Failed to generate devotional
+[FAIL] 2026-08-27 — Failed to generate devotional
+--- PROGRESO: 80/102 procesados | OK=30 | FALLOS=50 ---
+[FAIL] 2026-08-28 — Failed to generate devotional
+[FAIL] 2026-08-29 — Failed to generate devotional
+[FAIL] 2026-08-30 — Failed to generate devotional
+[FAIL] 2026-08-31 — Failed to generate devotional
+[FAIL] 2026-09-01 — Failed to generate devotional
+[FAIL] 2026-09-02 — Failed to generate devotional
+[FAIL] 2026-09-03 — Failed to generate devotional
+[FAIL] 2026-09-04 — Failed to generate devotional
+[FAIL] 2026-09-05 — Failed to generate devotional
+[FAIL] 2026-09-06 — Failed to generate devotional
+--- PROGRESO: 90/102 procesados | OK=30 | FALLOS=60 ---
+[FAIL] 2026-09-07 — Failed to generate devotional
+[FAIL] 2026-09-08 — Failed to generate devotional
+[FAIL] 2026-09-09 — Failed to generate devotional
+[FAIL] 2026-09-10 — Failed to generate devotional
+[FAIL] 2026-09-11 — Failed to generate devotional
+[FAIL] 2026-09-12 — Failed to generate devotional
+[FAIL] 2026-09-13 — Failed to generate devotional
+[FAIL] 2026-09-14 — Failed to generate devotional
+[FAIL] 2026-09-15 — Failed to generate devotional
+[FAIL] 2026-09-16 — Failed to generate devotional
+--- PROGRESO: 100/102 procesados | OK=30 | FALLOS=70 ---
+[FAIL] 2026-09-17 — Failed to generate devotional
+[FAIL] 2026-09-18 — Failed to generate devotional
+
+=== FINALIZADO ===
+Total: 102 | OK: 30 | Fallos: 72
+Fechas fallidas: 2026-06-19 2026-06-25 2026-06-30 2026-07-07 2026-07-13 2026-07-14 2026-07-15 2026-07-16 2026-07-17 2026-07-18 2026-07-19 2026-07-20 2026-07-21 2026-07-22 2026-07-23 2026-07-24 2026-07-25 2026-07-26 2026-07-27 2026-07-28 2026-07-29 2026-07-30 2026-07-31 2026-08-01 2026-08-02 2026-08-03 2026-08-04 2026-08-05 2026-08-06 2026-08-07 2026-08-08 2026-08-09 2026-08-10 2026-08-11 2026-08-12 2026-08-13 2026-08-14 2026-08-15 2026-08-16 2026-08-17 2026-08-18 2026-08-19 2026-08-20 2026-08-21 2026-08-22 2026-08-23 2026-08-24 2026-08-25 2026-08-26 2026-08-27 2026-08-28 2026-08-29 2026-08-30 2026-08-31 2026-09-01 2026-09-02 2026-09-03 2026-09-04 2026-09-05 2026-09-06 2026-09-07 2026-09-08 2026-09-09 2026-09-10 2026-09-11 2026-09-12 2026-09-13 2026-09-14 2026-09-15 2026-09-16 2026-09-17 2026-09-18
