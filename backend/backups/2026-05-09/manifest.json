@@ -1,10 +1,10 @@
 {
   "backupDate": "2026-05-09",
-  "createdAt": "2026-05-09T16:36:32.371Z",
+  "createdAt": "2026-05-09T16:52:12.894Z",
   "appEnv": "dev",
   "counts": {
     "users": 7,
-    "devotionals": 276,
+    "devotionals": 279,
     "streakSnapshots": 6,
     "inventoryItems": 281,
     "devotionalCompletions": 87,
