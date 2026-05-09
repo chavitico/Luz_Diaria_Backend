@@ -427,7 +427,7 @@ IDIOMA Y CALIDAD:
 
   console.log(`[Devotional] Generating devotional for topic: ${topic.en}...`);
 
-  const response = await fetch("https://api.openai.com/v1/responses", {
+  const response = await fetch("https://api.openai.com/v1/chat/completions", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -435,7 +435,8 @@ IDIOMA Y CALIDAD:
     },
     body: JSON.stringify({
       model: "gpt-4o",
-      input: prompt,
+      messages: [{ role: "user", content: prompt }],
+      response_format: { type: "json_object" },
     }),
   });
 
@@ -446,26 +447,10 @@ IDIOMA Y CALIDAD:
   }
 
   const data = (await response.json()) as {
-    output?: Array<{
-      type: string;
-      content?: Array<{ type: string; text?: string }>;
-    }>;
+    choices?: Array<{ message?: { content?: string } }>;
   };
 
-  // Extract the text content from the response
-  let textContent = "";
-  if (data.output && Array.isArray(data.output)) {
-    for (const item of data.output) {
-      if (item.type === "message" && item.content) {
-        for (const content of item.content) {
-          if (content.type === "output_text" && content.text) {
-            textContent = content.text;
-            break;
-          }
-        }
-      }
-    }
-  }
+  const textContent = data.choices?.[0]?.message?.content ?? "";
 
   if (!textContent) {
     console.error(`[Devotional] No text content in response:`, JSON.stringify(data, null, 2));

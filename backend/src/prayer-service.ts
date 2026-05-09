@@ -72,7 +72,7 @@ Guidelines:
 
   console.log(`[DailyPrayer] Generating prayer with categories: ${categoryList || 'none'}`);
 
-  const response = await fetch("https://api.openai.com/v1/responses", {
+  const response = await fetch("https://api.openai.com/v1/chat/completions", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -80,7 +80,7 @@ Guidelines:
     },
     body: JSON.stringify({
       model: "gpt-4o",
-      input: prompt,
+      messages: [{ role: "user", content: prompt }],
     }),
   });
 
@@ -91,25 +91,10 @@ Guidelines:
   }
 
   const data = (await response.json()) as {
-    output?: Array<{
-      type: string;
-      content?: Array<{ type: string; text?: string }>;
-    }>;
+    choices?: Array<{ message?: { content?: string } }>;
   };
 
-  let textContent = "";
-  if (data.output && Array.isArray(data.output)) {
-    for (const item of data.output) {
-      if (item.type === "message" && item.content) {
-        for (const content of item.content) {
-          if (content.type === "output_text" && content.text) {
-            textContent = content.text;
-            break;
-          }
-        }
-      }
-    }
-  }
+  const textContent = data.choices?.[0]?.message?.content ?? "";
 
   if (!textContent) {
     throw new Error("No text content in OpenAI response");
