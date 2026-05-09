@@ -1,4 +1,4 @@
-import { generateDevotionalForDate } from "../src/devotional-service";
+import { generateNewFormatDevotionalForDate } from "../src/devotional-service";
 
 const DATES = [
   "2026-08-27",
@@ -16,7 +16,7 @@ const DATES = [
 for (const date of DATES) {
   process.stdout.write(`[fill-gaps] Generando ${date}... `);
   try {
-    await generateDevotionalForDate(date);
+    await generateNewFormatDevotionalForDate(date);
     console.log("✓");
   } catch (err) {
     console.log(`FALLÓ: ${err instanceof Error ? err.message : String(err)}`);
