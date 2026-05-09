@@ -45,9 +45,10 @@ interface DevotionalCardProps {
   onPress: () => void;
   onShare: () => void;
   onToggleFavorite: () => void;
+  isReserved?: boolean;
 }
 
-function DevotionalCard({ devotional, isFavorite, language, colors, onPress, onShare, onToggleFavorite }: DevotionalCardProps) {
+function DevotionalCard({ devotional, isFavorite, language, colors, onPress, onShare, onToggleFavorite, isReserved }: DevotionalCardProps) {
   const title = language === 'es' ? devotional.titleEs : devotional.title;
   const topic = language === 'es' ? devotional.topicEs : devotional.topic;
 
@@ -92,13 +93,23 @@ function DevotionalCard({ devotional, isFavorite, language, colors, onPress, onS
           <View className="flex-1 p-4">
             <View className="flex-row items-center justify-between mb-1">
               <View className="flex-row items-center">
-                <Calendar size={12} color={colors.textMuted} />
+                <Calendar size={12} color={isReserved ? colors.primary : colors.textMuted} />
                 <Text
                   className="text-xs ml-1"
-                  style={{ color: colors.textMuted }}
+                  style={{ color: isReserved ? colors.primary : colors.textMuted }}
                 >
                   {formatDate(devotional.date)}
                 </Text>
+                {isReserved && (
+                  <View
+                    className="ml-2 px-1.5 py-0.5 rounded-full"
+                    style={{ backgroundColor: colors.primary + '20' }}
+                  >
+                    <Text className="text-xs font-semibold" style={{ color: colors.primary }}>
+                      {language === 'es' ? 'Próximo' : 'Upcoming'}
+                    </Text>
+                  </View>
+                )}
               </View>
               <View className="flex-row items-center">
                 {/* Share Button */}
@@ -206,6 +217,7 @@ export default function LibraryScreen() {
   const [filter, setFilter] = useState<FilterType>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
+  const [showReserved, setShowReserved] = useState(false);
   const [showCategoryDropdown, setShowCategoryDropdown] = useState(false);
   const { data: devotionals, isLoading, isFetching, refetch } = useQuery({
     queryKey: ['allDevotionals'],
@@ -302,9 +314,15 @@ export default function LibraryScreen() {
     : null;
   // ─────────────────────────────────────────────────────────────────────────
 
+  // Reserved (future) devotionals sorted ascending by date
+  const reservedDevotionals = useMemo(
+    () => allMerged.filter((d) => d.date > today).sort((a, b) => a.date.localeCompare(b.date)),
+    [allMerged, today]
+  );
+
   const filteredDevotionals = useMemo(() => {
-    // Only today and past are visible
-    const visible = allMerged.filter((d) => d.date <= today);
+    // Only today and past are visible (unless showReserved is on)
+    const visible = allMerged.filter((d) => showReserved ? true : d.date <= today);
 
     return visible.filter((d) => {
       if (filter === 'favorites' && !favorites.includes(d.date)) return false;
@@ -395,9 +413,10 @@ export default function LibraryScreen() {
         onPress={() => handleDevotionalPress(item)}
         onShare={() => handleOpenShareModal(item)}
         onToggleFavorite={() => handleToggleFavorite(item)}
+        isReserved={item.date > today}
       />
     ),
-    [favorites, language, colors, handleDevotionalPress, handleOpenShareModal, handleToggleFavorite]
+    [favorites, language, colors, today, handleDevotionalPress, handleOpenShareModal, handleToggleFavorite]
   );
 
   return (
@@ -533,56 +552,67 @@ export default function LibraryScreen() {
           refreshing={isFetching}
           ListFooterComponent={
             reservedCount > 0 ? (
-              <View
-                className="mx-4 mt-4 mb-28 rounded-2xl overflow-hidden"
-                style={{ backgroundColor: colors.surface }}
-              >
-                <View
-                  className="px-5 py-4 flex-row items-center"
-                  style={{ borderLeftWidth: 3, borderLeftColor: colors.primary }}
+              <View className="mb-28">
+                <Pressable
+                  onPress={() => {
+                    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+                    setShowReserved((v) => !v);
+                  }}
+                  className="mx-4 mt-4 rounded-2xl overflow-hidden"
+                  style={{ backgroundColor: colors.surface }}
                 >
                   <View
-                    className="w-10 h-10 rounded-full items-center justify-center mr-3"
-                    style={{ backgroundColor: colors.primary + '18' }}
+                    className="px-5 py-4 flex-row items-center"
+                    style={{ borderLeftWidth: 3, borderLeftColor: colors.primary }}
                   >
-                    <Lock size={18} color={colors.primary} />
-                  </View>
-                  <View className="flex-1">
-                    <View className="flex-row items-center">
-                      <Text className="text-base font-bold mr-2" style={{ color: colors.text }}>
-                        {reservedCount} {language === 'es' ? 'devocionales reservados' : 'reserved devotionals'}
-                      </Text>
-                      {reservedDelta !== null && (
-                        <View
-                          className="px-2 py-0.5 rounded-full"
-                          style={{
-                            backgroundColor:
-                              reservedDelta > 0 ? '#22c55e20' :
-                              reservedDelta < 0 ? '#ef444420' :
-                              '#6b728020',
-                          }}
-                        >
-                          <Text
-                            className="text-xs font-bold"
+                    <View
+                      className="w-10 h-10 rounded-full items-center justify-center mr-3"
+                      style={{ backgroundColor: colors.primary + '18' }}
+                    >
+                      <Lock size={18} color={colors.primary} />
+                    </View>
+                    <View className="flex-1">
+                      <View className="flex-row items-center">
+                        <Text className="text-base font-bold mr-2" style={{ color: colors.text }}>
+                          {reservedCount} {language === 'es' ? 'devocionales reservados' : 'reserved devotionals'}
+                        </Text>
+                        {reservedDelta !== null && (
+                          <View
+                            className="px-2 py-0.5 rounded-full"
                             style={{
-                              color:
-                                reservedDelta > 0 ? '#16a34a' :
-                                reservedDelta < 0 ? '#dc2626' :
-                                colors.textMuted,
+                              backgroundColor:
+                                reservedDelta > 0 ? '#22c55e20' :
+                                reservedDelta < 0 ? '#ef444420' :
+                                '#6b728020',
                             }}
                           >
-                            {reservedDelta > 0 ? `+${reservedDelta}` : `${reservedDelta}`}
-                          </Text>
-                        </View>
-                      )}
+                            <Text
+                              className="text-xs font-bold"
+                              style={{
+                                color:
+                                  reservedDelta > 0 ? '#16a34a' :
+                                  reservedDelta < 0 ? '#dc2626' :
+                                  colors.textMuted,
+                              }}
+                            >
+                              {reservedDelta > 0 ? `+${reservedDelta}` : `${reservedDelta}`}
+                            </Text>
+                          </View>
+                        )}
+                      </View>
+                      <Text className="text-xs mt-0.5" style={{ color: colors.textMuted }}>
+                        {showReserved
+                          ? (language === 'es' ? 'Toca para ocultar' : 'Tap to hide')
+                          : (language === 'es' ? 'Toca para previsualizar' : 'Tap to preview')}
+                      </Text>
                     </View>
-                    <Text className="text-xs mt-0.5" style={{ color: colors.textMuted }}>
-                      {language === 'es'
-                        ? 'Preparados y listos para los próximos días'
-                        : 'Ready for upcoming days'}
-                    </Text>
+                    <ChevronDown
+                      size={20}
+                      color={colors.primary}
+                      style={{ transform: [{ rotate: showReserved ? '180deg' : '0deg' }] }}
+                    />
                   </View>
-                </View>
+                </Pressable>
               </View>
             ) : null
           }
