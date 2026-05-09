@@ -919,7 +919,11 @@ export async function ensureDevotionalsAhead(days = 7): Promise<void> {
 
     console.log(`[Ensure] Generating missing devotional for ${dateStr}…`);
     try {
-      await generateDevotionalForDate(dateStr);
+      if (dateStr > STATIC_END_DATE) {
+        await generateNewFormatDevotionalForDate(dateStr);
+      } else {
+        await generateDevotionalForDate(dateStr);
+      }
       console.log(`[Ensure] Devotional for ${dateStr} generated`);
     } catch (err) {
       // Non-fatal — log and continue so remaining dates are attempted

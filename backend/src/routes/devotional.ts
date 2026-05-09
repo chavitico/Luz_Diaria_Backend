@@ -8,6 +8,7 @@ import {
   generateDevotionalWithAI,
   getTopicForDate,
   ensureDevotionalsAhead,
+  ensureNewFormatAhead,
 } from "../devotional-service";
 import { prisma } from "../prisma";
 
@@ -280,10 +281,11 @@ devotionalRouter.post("/seed/:days", async (c) => {
 devotionalRouter.post("/ensure-ahead/:days", async (c) => {
   try {
     const days = parseInt(c.req.param("days"), 10);
-    if (isNaN(days) || days < 1 || days > 60) {
-      return c.json({ error: "Days must be between 1 and 60" }, 400);
+    if (isNaN(days) || days < 1 || days > 200) {
+      return c.json({ error: "Days must be between 1 and 200" }, 400);
     }
     await ensureDevotionalsAhead(days);
+    await ensureNewFormatAhead(days);
     return c.json({ success: true, message: `Ensured ${days} devotionals ahead` });
   } catch (error) {
     console.error("[API] Error ensuring devotionals ahead:", error);
@@ -429,5 +431,32 @@ devotionalRouter.post("/bulk-upsert", async (c) => {
     return c.json({ inserted, skipped, errors, total: items.length });
   } catch (error) {
     return c.json({ error: "Failed to bulk upsert" }, 500);
+  }
+});
+
+// One-time reimport: deletes corrupt range and reimports from GitHub
+// POST /api/devotional/admin/reimport-github
+// Body: { deleteFrom: "2026-09-19", deleteTo: "2026-12-11", importDays: 140 }
+devotionalRouter.post("/admin/reimport-github", async (c) => {
+  try {
+    const body = await c.req.json().catch(() => ({})) as Record<string, string | number>;
+    const deleteFrom = (body.deleteFrom as string) ?? "2026-09-19";
+    const deleteTo = (body.deleteTo as string) ?? "2026-12-11";
+    const importDays = Number(body.importDays ?? 140);
+
+    const deleted = await prisma.devotional.deleteMany({
+      where: { date: { gte: deleteFrom, lte: deleteTo } },
+    });
+    console.log(`[Reimport] Deleted ${deleted.count} devotionals (${deleteFrom} → ${deleteTo})`);
+
+    await ensureNewFormatAhead(importDays);
+
+    const count = await prisma.devotional.count({
+      where: { date: { gte: deleteFrom } },
+    });
+    return c.json({ deleted: deleted.count, imported: count, importDays });
+  } catch (error) {
+    console.error("[Reimport] Failed:", error);
+    return c.json({ error: "Reimport failed" }, 500);
   }
 });
