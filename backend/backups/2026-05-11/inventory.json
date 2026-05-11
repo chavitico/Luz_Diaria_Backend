@@ -1965,5 +1965,12 @@
     "itemId": "badge_companero_oracion",
     "acquiredAt": "2026-05-07T16:24:53.107Z",
     "source": "achievement"
+  },
+  {
+    "id": "cmp1d5v3f001lm298ropjqkuj",
+    "userId": "cmml8uiit0000m2vluztbkjwf",
+    "itemId": "badge_guardian_palabra",
+    "acquiredAt": "2026-05-11T15:35:43.275Z",
+    "source": "achievement"
   }
 ]

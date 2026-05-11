@@ -8,12 +8,12 @@
     "titleId": "title_lord_my_light",
     "themeId": "theme_trono_azul",
     "selectedMusicId": "music_free_1",
-    "points": 18334,
+    "points": 18384,
     "streakCurrent": 57,
     "streakBest": 57,
-    "devotionalsCompleted": 99,
-    "totalTimeSeconds": 434548,
-    "lastActiveAt": "2026-05-09T14:26:28.142Z",
+    "devotionalsCompleted": 100,
+    "totalTimeSeconds": 434777,
+    "lastActiveAt": "2026-05-11T15:35:43.179Z",
     "communityOptIn": true,
     "prayerDisplayOptIn": true,
     "supportCount": 0,
@@ -22,7 +22,7 @@
     "activeBadgeId": "badge_fundador",
     "deviceId": null,
     "createdAt": "2026-03-10T23:31:11.814Z",
-    "updatedAt": "2026-05-09T22:45:02.919Z"
+    "updatedAt": "2026-05-11T15:36:42.880Z"
   },
   {
     "id": "cmmm73mlb000am2o9etdf038g",

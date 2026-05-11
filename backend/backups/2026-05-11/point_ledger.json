@@ -3348,5 +3348,15 @@
     "amount": 50,
     "metadata": "{}",
     "createdAt": "2026-05-09T14:26:13.167Z"
+  },
+  {
+    "id": "cmp1d5ur2001cm298qvtma8zn",
+    "userId": "cmml8uiit0000m2vluztbkjwf",
+    "ledgerId": "devotional_2026-05-11",
+    "type": "devotional_complete",
+    "dateId": "2026-05-11",
+    "amount": 50,
+    "metadata": "{}",
+    "createdAt": "2026-05-11T15:35:42.830Z"
   }
 ]
