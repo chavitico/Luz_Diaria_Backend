@@ -1,0 +1,20 @@
+{
+  "backupDate": "2026-05-11",
+  "createdAt": "2026-05-11T15:28:26.982Z",
+  "appEnv": "dev",
+  "counts": {
+    "users": 7,
+    "devotionals": 216,
+    "streakSnapshots": 6,
+    "inventoryItems": 281,
+    "devotionalCompletions": 87,
+    "supportTickets": 39,
+    "prayerRequests": 9,
+    "pointLedgerEntries": 335,
+    "collectionClaims": 11,
+    "userChapterProgress": 5,
+    "weeklyProgress": 80,
+    "userFavorites": 0,
+    "userGifts": 40
+  }
+}
