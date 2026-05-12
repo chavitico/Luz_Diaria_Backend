@@ -60,6 +60,18 @@ app.get("/health", (c) =>
   c.json({ status: "ok", appEnv: env.APP_ENV, isProd: IS_PROD })
 );
 
+// Temporary export download endpoint
+app.get("/migration-export", (c) => {
+  const { readFileSync, existsSync } = require("fs");
+  const path = require("path");
+  const file = path.join(import.meta.dir, "../migration/full-export.json");
+  if (!existsSync(file)) return c.json({ error: "Export not found" }, 404);
+  const content = readFileSync(file, "utf-8");
+  c.header("Content-Disposition", "attachment; filename=\"full-export.json\"");
+  c.header("Content-Type", "application/json");
+  return c.body(content);
+});
+
 // Debug endpoint — returns environment, DB identity, and community members
 // This is intentionally public (no auth) for cross-environment diagnosis
 app.get("/api/debug/env", async (c) => {
